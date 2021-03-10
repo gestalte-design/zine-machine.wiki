@@ -1,6 +1,4 @@
-# Contributions
-
-### Making modifications to the zine machine blocks or adding block variations
+## Making modifications to the zine machine blocks or adding block variations
 
 _If you wish to add a new block variation for letters, spacers, or graphics_
 
@@ -11,7 +9,7 @@ If the scope of your change is larger than a days work, or will alter the folder
   * if that folder doesn't exist, please create it using your best judgement
 * push 
 
-### Making a change to the zine machine body
+## Making a change to the zine machine body
 
 _If you wish to make a change to some element of the zine machine body_
 
